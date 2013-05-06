@@ -7,6 +7,6 @@
 
 ### Third Party Resources
 * [Another JS API Reference](http://suitecoder.appspot.com/static/api.html)
-* [Misc Tips & Tricks](http://www.exploreconsulting.com/netsuite_tips_and_tricks.htm)
-* [DreamXTeam](http://dreamxtream.wordpress.com/) – blog with a lot of helpful tips & tricks
+* [Explore Consultiung](http://www.exploreconsulting.com/netsuite_tips_and_tricks.htm) – misc tips & tricks
+* [DreamXTeam](http://dreamxtream.wordpress.com/) – another tips & tricks blog
 * [Me.Thoughts.ToString()](http://kikosantos.net/tech/) – older blog with lots of helpful tips
