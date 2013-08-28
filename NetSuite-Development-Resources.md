@@ -1,8 +1,12 @@
 ### Official Resources
 * [SuiteTalk Documentation Index](http://www.netsuite.com/portal/developers/resources/suitetalk-documentation.shtml) – contains a link to the wsdl, schema browser, and platform guide, and records guide
-* [Official UserGroup](http://usergroup.netsuite.com/)
+* [WSDL](https://webservices.netsuite.com/wsdl/v2013_1_0/netsuite.wsdl)
+* [Schema Browser](https://system.netsuite.com/help/helpcenter/en_US/SchemaBrowser/indexv2013_1_0.html)
+* [SuiteTalk Documentation](https://system.netsuite.com/help/helpcenter/en_US/Output/Help/SuiteCloudCustomizationScriptingWebServices/SuiteTalkWebServices/SuiteTalkWebServices.html)
+* [SuiteTalk Record Documentation](https://system.netsuite.com/help/helpcenter/en_US/Output/Help/SuiteCloudCustomizationScriptingWebServices/SuiteTalkWebServices/SuiteTalkWebServicesRecords-pt.html) – XSDs can be found by going to the SuiteTalk Records documentation and navigating to documentation on a particular record. There is a link on the top of the documentation for record linking to the XSD.
+* [SuiteTalk Platform Information](https://system.netsuite.com/help/helpcenter/en_US/Output/Help/SuiteCloudCustomizationScriptingWebServices/SuiteTalkWebServices/SuiteTalkWebServicesPlatformInformationGuide-pt.html)
+* [Official User Group](http://usergroup.netsuite.com/)
 * [Summary of the Javascript API](https://system.sandbox.netsuite.com/app/common/scripting/nlapihandler.nl?downloadapi=T)
-* XSDs can be found by going to the [SuiteTalk Records documentation](https://system.netsuite.com/help/helpcenter/en_US/Output/Help/SuiteFlex/WebServices/SuiteTalkWebServicesRecordsGuide.html) and navigating to documentation on a particular record. There is a link on the top of the documentation for record linking to the XSD.
 * [NetSuite System Status](https://status.netsuite.com/) – takes a while for updates to be posted.
 
 ### Third Party Resources
