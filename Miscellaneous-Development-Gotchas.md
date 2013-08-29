@@ -5,3 +5,4 @@
     #class and #class= methods for this class. This is very obviously a problem.  You can,
     instead, define a 'klass' field that will be turned into 'class' before being submitted
     to the API. The Invoice record has an example of this.
+  * Minimum `pageSize` for searching is 5
