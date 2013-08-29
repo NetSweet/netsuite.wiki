@@ -10,6 +10,7 @@
 * [NetSuite System Status](https://status.netsuite.com/) – takes a while for updates to be posted.
 
 ### Third Party Resources
+* [Dave Weiss](http://www.daveweiss.net/)
 * [Another JS API Reference](http://suitecoder.appspot.com/static/api.html)
 * [Explore Consultiung](http://www.exploreconsulting.com/netsuite_tips_and_tricks.htm) – misc tips & tricks
 * [DreamXTeam](http://dreamxtream.wordpress.com/) – another tips & tricks blog
