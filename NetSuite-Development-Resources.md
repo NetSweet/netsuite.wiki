@@ -16,3 +16,4 @@
 * [DreamXTeam](http://dreamxtream.wordpress.com/) – another tips & tricks blog
 * [Me.Thoughts.ToString()](http://kikosantos.net/tech/) – older blog with lots of helpful tips
 * [Fourth Wave Consulting](http://www.fourthwc.com/netsuite) - NetSuite & SEO blog with detailed articles & technical walkthroughs
+* [No-Nonsense Blog](http://benjsicam.me/category/netsuite/) - some good articles on using the NetSuite WebServices API
