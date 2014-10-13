@@ -1,7 +1,8 @@
 ### Official Resources
 * [SuiteTalk Documentation Index](http://www.netsuite.com/portal/developers/resources/suitetalk-documentation.shtml) – contains a link to the wsdl, schema browser, and platform guide, and records guide
 * [WSDL](https://webservices.netsuite.com/wsdl/v2013_1_0/netsuite.wsdl) – I would recommend downloading the WSDL zip and pulling it up in Sublime Text. It's a great reference when trying to figure out how to structure XML.
-* [Schema Browser](https://system.netsuite.com/help/helpcenter/en_US/SchemaBrowser/indexv2013_1_0.html)
+* [Schema Browser 2013](https://system.netsuite.com/help/helpcenter/en_US/SchemaBrowser/indexv2013_1_0.html)
+* [Schema Browser 2014](https://system.netsuite.com/help/helpcenter/en_US/srbrowser/Browser2014_1/schema/record/account.html)
 * [SuiteTalk Documentation](https://system.netsuite.com/help/helpcenter/en_US/Output/Help/SuiteCloudCustomizationScriptingWebServices/SuiteTalkWebServices/SuiteTalkWebServices.html)
 * [SuiteTalk Record Documentation](https://system.netsuite.com/help/helpcenter/en_US/Output/Help/SuiteCloudCustomizationScriptingWebServices/SuiteTalkWebServices/SuiteTalkWebServicesRecords-pt.html) – XSDs can be found by going to the SuiteTalk Records documentation and navigating to documentation on a particular record. There is a link on the top of the documentation for record linking to the XSD.
 * [SuiteTalk Platform Information](https://system.netsuite.com/help/helpcenter/en_US/Output/Help/SuiteCloudCustomizationScriptingWebServices/SuiteTalkWebServices/SuiteTalkWebServicesPlatformInformationGuide-pt.html)
