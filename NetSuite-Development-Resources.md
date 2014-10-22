@@ -9,6 +9,8 @@
 * [Official User Group](http://usergroup.netsuite.com/)
 * [Summary of the Javascript API](https://system.sandbox.netsuite.com/app/common/scripting/nlapihandler.nl?downloadapi=T)
 * [NetSuite System Status](https://status.netsuite.com/) – takes a while for updates to be posted.
+* Release Notes
+  * [2013](http://www.netsuite.com/portal/partners/integration/download/ReleaseNotes_2013.1.0_WebServices.pdf)
 
 ### Third Party Resources
 * [Dave Weiss](http://www.daveweiss.net/)
