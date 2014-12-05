@@ -4,6 +4,10 @@
 * The phone field has a 21 character limit. This will cause a fatal error if not respected
 * The first name field has a 33 character limit. This will cause a fatal error if not respected
 
+### Searching
+* "Note that a given entity is allowed to have two search IDs alive at a time. The oldest ID is expunged if a third is created. For SuiteCloud Plus users, a maximum of 20 search IDs are stored for a single SuiteCloud Plus user (two IDs per session x ten current logins). (For information on the SuiteCloud Plus license, see Enabling Web Services Concurrent Users with SuiteCloud Plus.)"
+* "Search IDs expire if they have not been used within 15 minutes after their creation. Passing an expired or invalid searchId will return search results with a “failed” status and StatusDetailCode=INVALID_JOB_ID." I have also gotten `INVALID_SEARCH_MORE` errors.
+
 ### Tasks
 * If you assign a contact without a company on a task, creating the task will fail with `Invalid contact reference key CONTACT_INTERNAL_ID for company &lt;NULL&gt;.`
 * If you assign a contact with a company (customer) whose does not have you listed as a contact it will fail with `Invalid contact reference key CONTACT_INTERNAL_ID for company CUSTOMER_INTERNAL_ID.`
