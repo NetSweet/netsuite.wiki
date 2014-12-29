@@ -20,6 +20,7 @@
 * `internalId` on CustomerAddressbook records are handled differently that most `internalId`s on records.
   * it's an element, not an attribute
   * if you have a `CustomerAddressbook`'s `internalId` and include it in your update call the `internalId` will not change on the CustomerAddressbook. If `replaceAll` is true this causes `CustomerAddressbook`s that have an internalId which matches an existing internalId to not be replaced.
+* It's impossible to get the `entityID` without the entity same concatenated to the ID via a `get` call. However, you CAN get to it through an advanced search.
 
 ### API Versions
 * NS will [change the XML structure without notice](https://github.com/RevolutionPrep/netsuite/issues/61). The only way to reliably detect changes between versions is to diff the XSDs for various objects.
