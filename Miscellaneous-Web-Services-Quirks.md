@@ -3,6 +3,7 @@
 * Minimum `pageSize` for searching is 5
 * The phone field has a 21 character limit. This will cause a fatal error if not respected
 * The first name field has a 33 character limit. This will cause a fatal error if not respected
+* When running a mass update in the GUI, you will encounter some limits. For instance, mass updates have failed with "Failed with the following error message:" around the 40k mark
 
 ### Searching
 * "Note that a given entity is allowed to have two search IDs alive at a time. The oldest ID is expunged if a third is created. For SuiteCloud Plus users, a maximum of 20 search IDs are stored for a single SuiteCloud Plus user (two IDs per session x ten current logins). (For information on the SuiteCloud Plus license, see Enabling Web Services Concurrent Users with SuiteCloud Plus.)"
