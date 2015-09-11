@@ -11,6 +11,7 @@
 * [NetSuite System Status](https://status.netsuite.com/) – takes a while for updates to be posted.
 * Release Notes
   * [2013](http://www.netsuite.com/portal/partners/integration/download/ReleaseNotes_2013.1.0_WebServices.pdf)
+  * [Merge Diff](https://system.netsuite.com/help/helpcenter/en_US/WSDiff/2015_1/2015_1.html) – useful information about what has changed in the WSDL.
 
 ### Third Party Resources
 * [Dave Weiss](http://www.daveweiss.net/)
