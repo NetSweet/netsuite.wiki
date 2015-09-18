@@ -15,10 +15,10 @@
 
 ### Third Party Resources
 * [Dave Weiss](http://www.daveweiss.net/)
+* [NoobSnippet Blog](https://noobsnippets.wordpress.com/2015/08/17/netsuite-api-integration-with-ruby-on-rails-part-1-queries/) - Examples of Get, Search, Add requests using the Gem in a Rails project.
 * [Another JS API Reference](http://suitecoder.appspot.com/static/api.html)
 * [Explore Consultiung](http://www.exploreconsulting.com/netsuite_tips_and_tricks.htm) – misc tips & tricks
 * [DreamXTeam](http://dreamxtream.wordpress.com/) – another tips & tricks blog
 * [Me.Thoughts.ToString()](http://kikosantos.net/tech/) – older blog with lots of helpful tips
 * [Fourth Wave Consulting](http://www.fourthwc.com/netsuite) - NetSuite & SEO blog with detailed articles & technical walkthroughs
-* [NoobSnippet Blog](https://noobsnippets.wordpress.com/2015/08/17/netsuite-api-integration-with-ruby-on-rails-part-1-queries/) - Examples of Get, Search, Add requests.
 * [No-Nonsense Blog](http://benjsicam.me/category/netsuite/) - some good articles on using the NetSuite WebServices API
