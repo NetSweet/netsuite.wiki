@@ -14,12 +14,12 @@
   * [Merge Diff](https://system.netsuite.com/help/helpcenter/en_US/WSDiff/2015_1/2015_1.html) – useful information about what has changed in the WSDL.
 
 ### Third Party Resources
-* [Dave Weiss](http://www.daveweiss.net/)
+* [Dave Weiss](http://www.daveweiss.net/) - discontinued
 * [NoobSnippet Blog](https://noobsnippets.wordpress.com/2015/08/17/netsuite-api-integration-with-ruby-on-rails-part-1-queries/) - Examples of Get, Search, Add requests using the Gem in a Rails project.
 * [Another JS API Reference](http://suitecoder.appspot.com/static/api.html)
 * [Explore Consultiung](http://www.exploreconsulting.com/netsuite_tips_and_tricks.htm) – misc tips & tricks
 * [DreamXTeam](http://dreamxtream.wordpress.com/) – another tips & tricks blog
-* [Me.Thoughts.ToString()](http://kikosantos.net/tech/) – older blog with lots of helpful tips
+* [Me.Thoughts.ToString()](http://kikosantos.net/tech/) – older blog with lots of helpful tips  - link broken
 * [Fourth Wave Consulting](http://www.fourthwc.com/netsuite) - NetSuite & SEO blog with detailed articles & technical walkthroughs
 * [No-Nonsense Blog](http://benjsicam.me/category/netsuite/) - some good articles on using the NetSuite WebServices API
 * [PHP API Wrapper](https://github.com/ryanwinchester/netsuite-php) - A sane API Wrapper using composer autoloading and namespaces.
