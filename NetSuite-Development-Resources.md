@@ -6,7 +6,7 @@
 * [Schema Browser 2013](https://system.netsuite.com/help/helpcenter/en_US/SchemaBrowser/indexv2013_1_0.html)
 * [Schema Browser 2014](https://system.netsuite.com/help/helpcenter/en_US/srbrowser/Browser2014_1/schema/record/account.html)
 * [Schema Browser 2016](https://system.netsuite.com/help/helpcenter/en_US/srbrowser/Browser2016_2/schema/record/account.html)
-* [SuiteTalk Documentation](https://system.netsuite.com/help/helpcenter/en_US/Output/Help/SuiteCloudCustomizationScriptingWebServices/SuiteTalkWebServices/SuiteTalkWebServices.html)
+* [SuiteTalk Documentation](https://system.netsuite.com/help/helpcenter/en_US/Output/Help/SuiteCloudCustomizationScriptingWebServices/SuiteTalkWebServices/SuiteTalkWebServices.html) - Broken link
 * [SuiteTalk Record Documentation](https://system.netsuite.com/help/helpcenter/en_US/Output/Help/SuiteCloudCustomizationScriptingWebServices/SuiteTalkWebServices/SuiteTalkWebServicesRecords-pt.html) – XSDs can be found by going to the SuiteTalk Records documentation and navigating to documentation on a particular record. There is a link on the top of the documentation for record linking to the XSD.
 * [SuiteTalk Platform Information](https://system.netsuite.com/help/helpcenter/en_US/Output/Help/SuiteCloudCustomizationScriptingWebServices/SuiteTalkWebServices/SuiteTalkWebServicesPlatformInformationGuide-pt.html)
 * [Official User Group](http://usergroup.netsuite.com/)
