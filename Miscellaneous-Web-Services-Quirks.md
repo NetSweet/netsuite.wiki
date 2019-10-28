@@ -9,6 +9,7 @@
 ### Searching
 * "Note that a given entity is allowed to have two search IDs alive at a time. The oldest ID is expunged if a third is created. For SuiteCloud Plus users, a maximum of 20 search IDs are stored for a single SuiteCloud Plus user (two IDs per session x ten current logins). (For information on the SuiteCloud Plus license, see Enabling Web Services Concurrent Users with SuiteCloud Plus.)"
 * "Search IDs expire if they have not been used within 15 minutes after their creation. Passing an expired or invalid searchId will return search results with a “failed” status and StatusDetailCode=INVALID_JOB_ID." I have also gotten `INVALID_SEARCH_MORE` errors.
+* "Results may be missing. For example, if a record from the first results page is updated and it no longer fits the criteria, another record now fits into page one. However, because earlier pages are skipped when going through subsequent pages of search results, this record is not returned."
 
 ### Tasks
 * If you assign a contact without a company on a task, creating the task will fail with `Invalid contact reference key CONTACT_INTERNAL_ID for company &lt;NULL&gt;.`
