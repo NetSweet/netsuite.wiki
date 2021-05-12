@@ -17,6 +17,7 @@
   * [Merge Diff](https://system.netsuite.com/help/helpcenter/en_US/WSDiff/2015_1/2015_1.html) – useful information about what has changed in the WSDL.
 
 ### Third Party Resources
+* [Mike Bianco's Blog](http://mikebian.co/tag/netsuite/)
 * [NoobSnippet Blog](https://noobsnippets.wordpress.com/2015/08/17/netsuite-api-integration-with-ruby-on-rails-part-1-queries/) - Examples of Get, Search, Add requests using the Gem in a Rails project.
 * [Another JS API Reference](http://suitecoder.appspot.com/static/api.html)
 * [Explore Consulting](http://www.exploreconsulting.com/netsuite_tips_and_tricks.htm) – misc tips & tricks
