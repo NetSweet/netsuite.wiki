@@ -1,0 +1,1 @@
+I'm creating this page to share some code snippets that took longer to build due to lack of documentation and may be useful for everyone who will use this gem
